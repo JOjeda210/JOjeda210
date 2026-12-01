@@ -9,7 +9,7 @@ I am a software engineering student, backend Software developer
 
 
 * 🌍  I'm based in Cancún, Mexico 🏖️☀️
-* ✉️  You can contact me at [ojedajesus232@gmail.com](mailto:ojedajesus232@gmail.com)
+* ✉️  You can contact me at [contact@jojedadev.com](mailto:contact@jojedadev.com)
 
 ### Skills
 
